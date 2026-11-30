@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "updated_at": "2026-12-01T00:33:31+08:00",
+  "events": [
+    {
+      "event_id": "giftevt-8b5a719055784356bf825c2a6f7771c3",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "san-9c38322c06cc43598286491ec9d2bd17",
+      "gift_date": 1,
+      "gift_type": "text",
+      "title": "3",
+      "created_at": "2026-12-01T00:28:43+08:00"
+    },
+    {
+      "event_id": "giftevt-afde56d8f4c64b49abd274f9b5015137",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "san-9c38322c06cc43598286491ec9d2bd17",
+      "gift_date": 1,
+      "gift_type": "text",
+      "title": "3",
+      "created_at": "2026-12-01T00:33:31+08:00"
+    }
+  ],
+  "read_cursors": {
+    "san": "",
+    "yan": ""
+  },
+  "read_event_ids": {
+    "san": [],
+    "yan": []
+  }
+}
