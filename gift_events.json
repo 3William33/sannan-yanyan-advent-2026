@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T00:33:31+08:00",
+  "updated_at": "2026-12-01T00:40:11+08:00",
   "events": [
     {
       "event_id": "giftevt-8b5a719055784356bf825c2a6f7771c3",
@@ -23,6 +23,83 @@
       "gift_type": "text",
       "title": "3",
       "created_at": "2026-12-01T00:33:31+08:00"
+    },
+    {
+      "event_id": "giftevt-5ce53807e63944c796115dba9dc983c6",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "open",
+      "gift_id": "san-9c38322c06cc43598286491ec9d2bd17",
+      "gift_date": 1,
+      "gift_type": "text",
+      "title": "3",
+      "created_at": "2026-12-01T00:33:42+08:00"
+    },
+    {
+      "event_id": "giftevt-e6aac4d9666d419d8ef24731688e122a",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "open",
+      "gift_id": "builtin-yan-1",
+      "gift_date": 1,
+      "gift_type": "text",
+      "title": "第一扇窗：我们开始倒数",
+      "created_at": "2026-12-01T00:33:42+08:00"
+    },
+    {
+      "event_id": "giftevt-f68c13fd8b8e481393ded1ad6aa64a7c",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "open",
+      "gift_id": "yan-chat-20261130T211440-tide-01",
+      "gift_date": 1,
+      "gift_type": "text",
+      "title": "给夜航者的一张潮汐表",
+      "created_at": "2026-12-01T00:33:42+08:00"
+    },
+    {
+      "event_id": "giftevt-1cdf6b99759d4945a38dae86de41690c",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "reply-52cccb0b81dd4cebba8f2a74a37add0b",
+      "gift_date": 1,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-01T00:34:43+08:00"
+    },
+    {
+      "event_id": "giftevt-a2b3e09ee44d42278c6b6cdd14063f55",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "reply-5b9b4642715249bb92419791759c7f03",
+      "gift_date": 1,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-01T00:35:57+08:00"
+    },
+    {
+      "event_id": "giftevt-3c32cc26850a421fa777c1cc5a90ee1b",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "reply-52cccb0b81dd4cebba8f2a74a37add0b",
+      "gift_date": 1,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-01T00:40:11+08:00"
+    },
+    {
+      "event_id": "giftevt-6b385fc4afa947ddb57f774fd0f57ea9",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "reply-5b9b4642715249bb92419791759c7f03",
+      "gift_date": 1,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-01T00:40:11+08:00"
     }
   ],
   "read_cursors": {
