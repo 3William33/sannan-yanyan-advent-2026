@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T00:40:11+08:00",
+  "updated_at": "2026-12-01T01:07:17+08:00",
   "events": [
     {
       "event_id": "giftevt-8b5a719055784356bf825c2a6f7771c3",
@@ -100,6 +100,28 @@
       "gift_type": "text",
       "title": "写给这份礼物的回信",
       "created_at": "2026-12-01T00:40:11+08:00"
+    },
+    {
+      "event_id": "giftevt-74ea74435cf846fd821b482e46dea263",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "san-dbed7e30413a49deb05f471fe38368ed",
+      "gift_date": 1,
+      "gift_type": "text",
+      "title": "You're so much more than I deserve.",
+      "created_at": "2026-12-01T01:05:01+08:00"
+    },
+    {
+      "event_id": "giftevt-b29f2985e5cc4b4baca43dd28f69a6cd",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "san-dbed7e30413a49deb05f471fe38368ed",
+      "gift_date": 1,
+      "gift_type": "text",
+      "title": "You're so much more than I deserve.",
+      "created_at": "2026-12-01T01:07:16+08:00"
     }
   ],
   "read_cursors": {
