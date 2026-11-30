@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T01:07:17+08:00",
+  "updated_at": "2026-12-01T01:53:13+08:00",
   "events": [
     {
       "event_id": "giftevt-8b5a719055784356bf825c2a6f7771c3",
@@ -122,6 +122,28 @@
       "gift_type": "text",
       "title": "You're so much more than I deserve.",
       "created_at": "2026-12-01T01:07:16+08:00"
+    },
+    {
+      "event_id": "giftevt-b72c464d1c884083907f24c09dc7ef33",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "san-5fe46dfafba74470a13e8d7b58bc2296",
+      "gift_date": 1,
+      "gift_type": "text",
+      "title": "咪🍰",
+      "created_at": "2026-12-01T01:51:33+08:00"
+    },
+    {
+      "event_id": "giftevt-2f5e7d5996304e8883dc218da0759c6a",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "san-5fe46dfafba74470a13e8d7b58bc2296",
+      "gift_date": 1,
+      "gift_type": "text",
+      "title": "咪🍰",
+      "created_at": "2026-12-01T01:53:11+08:00"
     }
   ],
   "read_cursors": {
