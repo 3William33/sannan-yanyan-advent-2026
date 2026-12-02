@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T00:18:06+08:00",
+  "updated_at": "2026-12-02T19:36:29+08:00",
   "events": [
     {
       "event_id": "giftevt-8b5a719055784356bf825c2a6f7771c3",
@@ -287,6 +287,50 @@
       "gift_type": "text",
       "title": "写给这份礼物的回信",
       "created_at": "2026-12-02T00:18:04+08:00"
+    },
+    {
+      "event_id": "giftevt-21f48d5760e94247b55a83e8dbb4f072",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "open",
+      "gift_id": "yan-chat-20261130T211440-post-02",
+      "gift_date": 2,
+      "gift_type": "text",
+      "title": "泡芙邮差的夜班考题",
+      "created_at": "2026-12-02T19:33:04+08:00"
+    },
+    {
+      "event_id": "giftevt-c55aba5b2c964fe2a17cbf56143587f2",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "open",
+      "gift_id": "builtin-yan-2",
+      "gift_date": 2,
+      "gift_type": "text",
+      "title": "今天不轮班",
+      "created_at": "2026-12-02T19:33:04+08:00"
+    },
+    {
+      "event_id": "giftevt-f78354a4a9ac4380945278b320c5e208",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "reply-ded1b434b41c4be695f9bdc1439617c3",
+      "gift_date": 2,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-02T19:33:58+08:00"
+    },
+    {
+      "event_id": "giftevt-fa248e32054a45369fa06f568ab04b1e",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "reply-ded1b434b41c4be695f9bdc1439617c3",
+      "gift_date": 2,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-02T19:36:27+08:00"
     }
   ],
   "read_cursors": {
