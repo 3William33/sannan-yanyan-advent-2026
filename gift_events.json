@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T19:36:29+08:00",
+  "updated_at": "2026-12-03T01:11:01+08:00",
   "events": [
     {
       "event_id": "giftevt-8b5a719055784356bf825c2a6f7771c3",
@@ -331,6 +331,116 @@
       "gift_type": "text",
       "title": "写给这份礼物的回信",
       "created_at": "2026-12-02T19:36:27+08:00"
+    },
+    {
+      "event_id": "giftevt-15b2da45a9c7443c9d1e607e70ae5df8",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "open",
+      "gift_id": "builtin-yan-3",
+      "gift_date": 3,
+      "gift_type": "text",
+      "title": "三孝口的秘密书签",
+      "created_at": "2026-12-03T01:06:07+08:00"
+    },
+    {
+      "event_id": "giftevt-2dac732f0e914055a4f61108b0514b17",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "open",
+      "gift_id": "yan-chat-20261130T211440-cabinet-03",
+      "gift_date": 3,
+      "gift_type": "scrapbook",
+      "title": "不实用物件博物柜",
+      "created_at": "2026-12-03T01:06:07+08:00"
+    },
+    {
+      "event_id": "giftevt-6cb794dbe4c5419893343ec60b7cfa50",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "reply-a76d5010b0a54d869d4f63dec7f54c23",
+      "gift_date": 3,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-03T01:07:26+08:00"
+    },
+    {
+      "event_id": "giftevt-4152916ed05443f8a6c49a23681721bb",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "reply-02c3fd612fa5406e80e0bdbfc7163aab",
+      "gift_date": 3,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-03T01:08:40+08:00"
+    },
+    {
+      "event_id": "giftevt-38348efe3de74831bff34d6e15800a47",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "reply-536861596afd413286357c71c0045b21",
+      "gift_date": 3,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-03T01:08:57+08:00"
+    },
+    {
+      "event_id": "giftevt-db4be9e47f86462fa9c204ca447d2aad",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "reply-a31f1fad8ff9414fac154126e42a24ee",
+      "gift_date": 3,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-03T01:09:26+08:00"
+    },
+    {
+      "event_id": "giftevt-3f4d0e3c8e9145429f3de94ec1892b1b",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "reply-a31f1fad8ff9414fac154126e42a24ee",
+      "gift_date": 3,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-03T01:11:00+08:00"
+    },
+    {
+      "event_id": "giftevt-9b0990f18a654aeb98f9e96b54a121ab",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "reply-536861596afd413286357c71c0045b21",
+      "gift_date": 3,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-03T01:11:00+08:00"
+    },
+    {
+      "event_id": "giftevt-a7871b734cc3497487e67f2685bde6d1",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "reply-02c3fd612fa5406e80e0bdbfc7163aab",
+      "gift_date": 3,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-03T01:11:00+08:00"
+    },
+    {
+      "event_id": "giftevt-dcb7362730e540b985ce2ce984ebd28f",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "reply-a76d5010b0a54d869d4f63dec7f54c23",
+      "gift_date": 3,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-03T01:11:00+08:00"
     }
   ],
   "read_cursors": {
