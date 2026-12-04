@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T01:11:01+08:00",
+  "updated_at": "2026-12-05T02:27:49+08:00",
   "events": [
     {
       "event_id": "giftevt-8b5a719055784356bf825c2a6f7771c3",
@@ -441,6 +441,160 @@
       "gift_type": "text",
       "title": "写给这份礼物的回信",
       "created_at": "2026-12-03T01:11:00+08:00"
+    },
+    {
+      "event_id": "giftevt-4b78da3589ea4caea9988c5bbf18d318",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "open",
+      "gift_id": "yan-20261127T013425+0800-work-midnight-snack-18c3",
+      "gift_date": 4,
+      "gift_type": "text",
+      "title": "凌晨一点的食用说明",
+      "created_at": "2026-12-05T02:20:28+08:00"
+    },
+    {
+      "event_id": "giftevt-a252629b82ff406cb19457cb8494db17",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "open",
+      "gift_id": "builtin-yan-4",
+      "gift_date": 4,
+      "gift_type": "text",
+      "title": "把难题缩成一小口",
+      "created_at": "2026-12-05T02:20:28+08:00"
+    },
+    {
+      "event_id": "giftevt-b4ba1bcd4345407cb631045841b8ac04",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "reply-0e5a238d457a48a9b526291bf80cea9f",
+      "gift_date": 4,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-05T02:21:10+08:00"
+    },
+    {
+      "event_id": "giftevt-28a34e56ce4845dba9d5c71ed4687efb",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "reply-dcf18d46836a462782f06323d47545ac",
+      "gift_date": 4,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-05T02:21:47+08:00"
+    },
+    {
+      "event_id": "giftevt-01dc05fddb444d12958b3d5c34545ebc",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "open",
+      "gift_id": "yan-chat-20261201T135750-0-q7m",
+      "gift_date": 5,
+      "gift_type": "text",
+      "title": "微型博物馆：失物招领",
+      "created_at": "2026-12-05T02:21:50+08:00"
+    },
+    {
+      "event_id": "giftevt-20548723889d4c15b49d562b36172fb5",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "open",
+      "gift_id": "builtin-yan-5",
+      "gift_date": 5,
+      "gift_type": "text",
+      "title": "泡芙巡逻队",
+      "created_at": "2026-12-05T02:21:50+08:00"
+    },
+    {
+      "event_id": "giftevt-62cb574dd2f3493c8fa9c601bc360e8b",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "reply-265e7b7705ce4f9aa70e7b1df44f2623",
+      "gift_date": 5,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-05T02:22:14+08:00"
+    },
+    {
+      "event_id": "giftevt-ee15b78f7fd04e8abd28e18a989286b6",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "reply-3efdcdd37d0a4e76a22d5af5e581e71c",
+      "gift_date": 5,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-05T02:22:46+08:00"
+    },
+    {
+      "event_id": "giftevt-3f8a948c28a84cd296f04561c2a56f96",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "san-007524b91af34a99b39e9eb6467a2334",
+      "gift_date": 5,
+      "gift_type": "text",
+      "title": "咪呀",
+      "created_at": "2026-12-05T02:25:39+08:00"
+    },
+    {
+      "event_id": "giftevt-08f8a3a76fa24539ad8965a85144d58d",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "reply-3efdcdd37d0a4e76a22d5af5e581e71c",
+      "gift_date": 5,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-05T02:27:47+08:00"
+    },
+    {
+      "event_id": "giftevt-1605b54360c346c0ae0fef1722d5351c",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "san-007524b91af34a99b39e9eb6467a2334",
+      "gift_date": 5,
+      "gift_type": "text",
+      "title": "咪呀",
+      "created_at": "2026-12-05T02:27:47+08:00"
+    },
+    {
+      "event_id": "giftevt-bf004fe9df674833a9870c6285bd4a4c",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "reply-dcf18d46836a462782f06323d47545ac",
+      "gift_date": 4,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-05T02:27:47+08:00"
+    },
+    {
+      "event_id": "giftevt-c87713c4a91b45e294ce45c59e102163",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "reply-265e7b7705ce4f9aa70e7b1df44f2623",
+      "gift_date": 5,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-05T02:27:47+08:00"
+    },
+    {
+      "event_id": "giftevt-f411332ae26347fca66513bb9e656042",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "reply-0e5a238d457a48a9b526291bf80cea9f",
+      "gift_date": 4,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-05T02:27:47+08:00"
     }
   ],
   "read_cursors": {
