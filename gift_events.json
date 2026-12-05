@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T02:27:49+08:00",
+  "updated_at": "2026-12-05T15:03:42+08:00",
   "events": [
     {
       "event_id": "giftevt-8b5a719055784356bf825c2a6f7771c3",
@@ -595,6 +595,28 @@
       "gift_type": "text",
       "title": "写给这份礼物的回信",
       "created_at": "2026-12-05T02:27:47+08:00"
+    },
+    {
+      "event_id": "giftevt-b327e014b22a43d6a8cb6a9d73e8cae8",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "reply-a5cf141b1da049aa90214dd2cffaaaba",
+      "gift_date": 5,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-05T15:02:35+08:00"
+    },
+    {
+      "event_id": "giftevt-42a4a1583a7f44a6add65fbcb2de3a54",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "reply-a5cf141b1da049aa90214dd2cffaaaba",
+      "gift_date": 5,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-05T15:03:41+08:00"
     }
   ],
   "read_cursors": {
