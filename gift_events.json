@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T15:03:42+08:00",
+  "updated_at": "2026-12-06T15:12:58+08:00",
   "events": [
     {
       "event_id": "giftevt-8b5a719055784356bf825c2a6f7771c3",
@@ -617,6 +617,94 @@
       "gift_type": "text",
       "title": "写给这份礼物的回信",
       "created_at": "2026-12-05T15:03:41+08:00"
+    },
+    {
+      "event_id": "giftevt-1fefae5ee5da4b9dbe47e6e5d82d8df7",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "open",
+      "gift_id": "yan-20261125-chat-snow-proof",
+      "gift_date": 6,
+      "gift_type": "text",
+      "title": "雪地上的一个反例",
+      "created_at": "2026-12-06T15:08:20+08:00"
+    },
+    {
+      "event_id": "giftevt-bb75929326ce4e378febc1728e0b2572",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "open",
+      "gift_id": "builtin-yan-6",
+      "gift_date": 6,
+      "gift_type": "text",
+      "title": "给探索者的失败通行证",
+      "created_at": "2026-12-06T15:08:20+08:00"
+    },
+    {
+      "event_id": "giftevt-b59b2058fa9f43759f77e1bb93a56032",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "reply-469c013ef9d54481a553f0ff3e5e8546",
+      "gift_date": 6,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-06T15:09:30+08:00"
+    },
+    {
+      "event_id": "giftevt-68a23523142647cc8dc97a364fa90f38",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "reply-5b8d97cc50414ff09162a47f40015cf8",
+      "gift_date": 6,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-06T15:10:00+08:00"
+    },
+    {
+      "event_id": "giftevt-1c8cdd36ceee47a282d79b77e19a39e2",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "create",
+      "gift_id": "reply-f5e03efa98124e85a7439991e9880705",
+      "gift_date": 6,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-06T15:10:38+08:00"
+    },
+    {
+      "event_id": "giftevt-00884f375214453f942538ededcf95e1",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "reply-469c013ef9d54481a553f0ff3e5e8546",
+      "gift_date": 6,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-06T15:12:53+08:00"
+    },
+    {
+      "event_id": "giftevt-02bcba90b2ef41318ca4849d2c81d8bd",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "reply-f5e03efa98124e85a7439991e9880705",
+      "gift_date": 6,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-06T15:12:53+08:00"
+    },
+    {
+      "event_id": "giftevt-92dd83ab0d5a419e9279bd451b924473",
+      "actor_id": "san",
+      "actor_name": "三三",
+      "event_type": "seal",
+      "gift_id": "reply-5b8d97cc50414ff09162a47f40015cf8",
+      "gift_date": 6,
+      "gift_type": "text",
+      "title": "写给这份礼物的回信",
+      "created_at": "2026-12-06T15:12:53+08:00"
     }
   ],
   "read_cursors": {
